@@ -4,7 +4,7 @@ User-agent: *
 Allow: /
 
 User-agent: Amazonbot
-Disallow: /
+Allow: /
 
 User-agent: DotBot
 Disallow: /
@@ -49,4 +49,4 @@ User-agent: SEOkicks
 Disallow: /
 
 User-agent: meta-webindexer
-Disallow: /
+Allow: /
