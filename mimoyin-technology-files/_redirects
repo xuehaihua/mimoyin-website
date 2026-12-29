@@ -118,7 +118,7 @@
 /waterproof-vent-membrane-outdoor-electronics.html  /waterproof-vent-membrane-outdoor-electronics/  301
 /waterproof-acoustic-membrane-outdoor-electronics  /waterproof-vent-membrane-outdoor-electronics/  301
 /automotive-waterproof-breathable-membrane.html  /automotive-waterproof-breathable-membrane/  301
-/mic-waterproof-vent-membrane-low-loss-app.html  /mic-waterproof-vent-membrane-low-loss-app/  301
+/mic-waterproof-vent-membrane-low-loss-app.html  /mic-waterproof-vent-membrane-low-loss/  301
 /technical-articles-on-membrane-technology.html  /technical-articles-on-membrane-technology/  301
 /tags/microphone-waterproof-acoustic-membrane/  /tags/sound-transmission-waterproof-film/  301
 /waterproof-acoustic-membrane-tws-earbuds.html  /waterproof-acoustic-membrane-tws-earbuds/  301
@@ -182,3 +182,13 @@
 # former short comparison guide -> detailed comparison guide (301)
 /eptfe-vs-tpu-membrane-comparison-guide/  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
 /eptfe-vs-tpu-membrane-comparison-guide  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
+
+
+# ===== B merge 2026-12-29: mic low-loss app page merged into main low-loss page =====
+/mic-waterproof-vent-membrane-low-loss-app/  /mic-waterproof-vent-membrane-low-loss/  301
+/mic-waterproof-vent-membrane-low-loss-app  /mic-waterproof-vent-membrane-low-loss/  301
+
+# ===== 2026-12-29: fix 3 broken legacy .html redirect chains (extensionless source) =====
+/ru-he-xuan-ze-gua-he-de-xie-ya-ping-heng-tou-qi-moxuan-xing-he-xin-yao-dian-quan-jie-xi-dian-zi-chan-pin-xuan-xing-xie-ya-ping-heng-tou-qi-mo-qian-bi-xu-kao-lu-de-6ge-guan-jian-yao-su-how-to-select-the-suitable-  /how-to-choose-the-right-waterproof-breathable-membrane-for-your-electronics-application/  301
+/ding-wei-qi-di-ke-xie-ya-ping-heng-tou-qi-mo-ying-yong-chang-jing-application-scenarios-of-locator-bottom-shell-pressure-balance-vent-membrane  /locator-bottom-shell-pressure-balance-vent-membrane/  301
+/yun-dong-xiang-ji-la-ba-fang-shui-tou-qi-mo-action-camera-speaker-waterproof-sound-membrane  /action-camera-waterproof-sound-membrane/  301

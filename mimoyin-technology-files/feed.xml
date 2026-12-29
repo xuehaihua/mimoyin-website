@@ -60,7 +60,7 @@
 <p>For the speaker port area, a specialized <a href="/acoustic-vent-membrane-waterproof-sound-permeable-membrane/"><strong>waterproof acoustic membrane</strong></a> is essential. Unlike standard waterproof membranes, acoustic variants are engineered to transmit sound waves with minimal distortion while still providing a waterproof barrier.</p>
 <p>The critical parameters for acoustic membranes in TWS applications include:</p>
 <ul>
-<li><strong>Sound transmission loss</strong> — should be less than 2dB across the audible frequency range (20Hz–20kHz)</li>
+<li><strong>Sound transmission loss</strong> — should be low acoustic loss across the audible frequency range (20Hz–20kHz)</li>
 <li><strong>Water entry pressure</strong> — minimum 50kPa for IP67-rated earbuds</li>
 <li><strong>Thickness</strong> — typically 0.05mm to 0.15mm for optimal acoustic performance</li>
 <li><strong>Adhesive compatibility</strong> — must bond securely to the earbud housing without gaps</li>
@@ -236,8 +236,8 @@
 <h3 class="markdown-h3">3.4 Acoustic Performance</h3>
 <p class="markdown-p">For speaker and microphone applications, acoustic insertion loss must be minimized:</p>
 <ul class="markdown-ul" data-level-mod="0">
-<li class="markdown-li"><strong>ePTFE acoustic grade:</strong> &lt;1dB loss (recommended for TWS and audio devices)</li>
-<li class="markdown-li"><strong>TPU acoustic grade:</strong> &lt;1dB loss (good for wearables)</li>
+<li class="markdown-li"><strong>ePTFE acoustic grade:</strong> low acoustic loss (recommended for TWS and audio devices)</li>
+<li class="markdown-li"><strong>TPU acoustic grade:</strong> low acoustic loss (good for wearables)</li>
 <li class="markdown-li"><strong>Standard membranes:</strong> Not suitable for critical audio applications</li>
 </ul>
 <p class="markdown-p">Explore our <a class="markdown-link" href="https://www.mimoyin.com/acoustic-waterproof-membrane/" target="_blank" rel="noopener noreferrer">Acoustic Waterproof Membrane</a> solutions for audio applications.</p>
@@ -262,7 +262,7 @@
 <p class="markdown-p"><strong>Recommended:</strong> ePTFE acoustic grade or TPU membrane</p>
 <figure class="post__image"><img loading="lazy"  src="https://www.mimoyin.com/media/posts/148/Acoustic-waterproof-membrane-for-TWS-earbuds-speaker-and-microphone.jpg" alt="Acoustic waterproof membrane for TWS earbuds speaker and microphone" width="500" height="500" sizes="(max-width: 48em) 100vw, 100vw" srcset="https://www.mimoyin.com/media/posts/148/responsive/Acoustic-waterproof-membrane-for-TWS-earbuds-speaker-and-microphone-xs.jpg 300w ,https://www.mimoyin.com/media/posts/148/responsive/Acoustic-waterproof-membrane-for-TWS-earbuds-speaker-and-microphone-sm.jpg 480w ,https://www.mimoyin.com/media/posts/148/responsive/Acoustic-waterproof-membrane-for-TWS-earbuds-speaker-and-microphone-md.jpg 768w"></figure>
 <ul class="markdown-ul" data-level-mod="0">
-<li class="markdown-li">Speaker vents (acoustic loss &lt;1dB)</li>
+<li class="markdown-li">Speaker vents (low acoustic loss)</li>
 <li class="markdown-li">Microphone protection</li>
 <li class="markdown-li">Sweat and water resistance</li>
 <li class="markdown-li">Compact dimensions (Ø3–5mm typical)</li>
@@ -371,7 +371,7 @@
 <tr><td>Thickness</td><td>20-100 um (acoustic vents thinner, structural vents thicker)</td></tr>
 <tr><td>Part shape</td><td>disc, ring, rectangle or custom contour - per drawing</td></tr>
 <tr><td>Water column</td><td>2-50 m depending on grade</td></tr>
-<tr><td>Acoustic loss (acoustic grades)</td><td>1 dB or less</td></tr>
+<tr><td>Acoustic loss (acoustic grades)</td><td>Low (custom-matched)</td></tr>
 <tr><td>Air permeability</td><td>200-12,000 ml/min at a Ø10 mm orifice under 7 kPa, 7 kPa</td></tr>
 <tr><td>Temperature range</td><td>-40 to +260 C continuous</td></tr>
 <tr><td>Sampling / production</td><td>3-5 days for samples; 7-15 days for mass production; MOQ per spec</td></tr></tbody>
@@ -435,7 +435,7 @@
 </tr>
 <tr>
 <td>Acoustic loss (acoustic grades)</td>
-<td>≤ 1 dB</td>
+<td>Low (custom-matched)</td>
 </tr>
 <tr>
 <td>Air permeability</td>
@@ -504,9 +504,9 @@
 <h2>ePTFE vs Other Die-Cut Membranes</h2>
 <p>The base film choice still governs performance after cutting:</p>
 <ul>
-<li><strong>ePTFE</strong> — best combination of breathability, acoustic transparency (≤1 dB on acoustic grades), and −40 ~ +260 °C stability; water column 2–50 m by grade.</li>
-<li><strong>Acoustic-grade PU/TPU</strong> — sound loss 0.5–1.5 dB on quality grades, but lower temperature ceiling and only 1–2 m water resistance; acceptable for low-spec, cost-sensitive parts.</li>
-<li><strong>Non-fluorine film</strong> — typically 6–10 dB acoustic loss and −40 ~ 120 °C; not for automotive or industrial.</li>
+<li><strong>ePTFE</strong> — best combination of breathability, acoustic transparency (low on acoustic grades), and −40 ~ +260 °C stability; water column 2–50 m by grade.</li>
+<li><strong>Acoustic-grade PU/TPU</strong> — low sound loss (grade-dependent) on quality grades, but lower temperature ceiling and only 1–2 m water resistance; acceptable for low-spec, cost-sensitive parts.</li>
+<li><strong>Non-fluorine film</strong> — typically high acoustic loss and −40 ~ 120 °C; not for automotive or industrial.</li>
 </ul>
 <p>Die-cutting does not change these material limits — it only shapes them. Specify the film grade first, then the cut.</p>
 <h2>OEM / ODM Engagement Process</h2>
@@ -536,8 +536,8 @@
 <p><strong>Q2: Can die-cut ePTFE membranes keep IP67/IP68?</strong> A: Yes. With the correct ePTFE grade and enclosure design, die-cut acoustic and vent membranes meet IP67/IP68. Achievable water column depends on the airflow grade.</p>
 <p><strong>Q3: What is the typical sampling and production lead time?</strong> A: Sampling is commonly 3–5 days after the drawing is received; mass production runs 7–15 days after approval, with MOQ set per specification.</p>
 <p><strong>Q4: How is air permeability specified for a cut part?</strong> A: We measure the finished part at a Ø10 mm orifice under 7 kPa differential pressure, reported in ml/min (typical range 200–12,000). This reflects the actual cut area, not just the raw roll.</p>
-<p><strong>Q5: ePTFE or PU for a die-cut acoustic vent?</strong> A: Choose ePTFE for the full combination of breathability, ≤1 dB acoustic loss, and −40 ~ +260 °C stability. Choose acoustic-grade PU only when the part is low-pressure, temperature-limited, and cost-driven.</p>
-<p><strong>Q6: What thicknesses are available for die-cut ePTFE?</strong> Die-cut parts are typically 20-100 um thick. Acoustic vents use thinner film to keep insertion loss low, while structural or pressure-relief vents use thicker film for durability and water column. Thickness is set per your specification.</p>
+<p><strong>Q5: ePTFE or PU for a die-cut acoustic vent?</strong> A: Choose ePTFE for the full combination of breathability, low acoustic loss, and −40 ~ +260 °C stability. Choose acoustic-grade PU only when the part is low-pressure, temperature-limited, and cost-driven.</p>
+<p><strong>Q6: What thicknesses are available for die-cut ePTFE?</strong> Die-cut parts are typically 20-100 um thick. Acoustic vents use thinner film to keep low insertion loss, while structural or pressure-relief vents use thicker film for durability and water column. Thickness is set per your specification.</p>
 <p><strong>Q7: Why validate the cut part instead of just the raw roll?</strong> Die-cutting changes the effective open area, so the same film reads differently once cut. Air permeability should be measured on the finished part at a 10 mm orifice under 7 kPa (200-12,000 ml/min), not just quoted from the raw roll.</p>
 <p><strong>Q8: What adhesive options work for automated assembly?</strong> The standard backing is 3M acrylic PSA for peel-and-stick mounting. For automated lines we can laminate the membrane to a carrier ring and supply non-adhesive parts, so parts are pick-and-place ready.</p>
 <p><strong>Q9: What is involved in die tooling and NRE?</strong> A steel-rule or laser-hardened die is built to your shape and diameter. Tooling is a one-time fixed cost that defines repeatability; because the die is reusable, per-part cost drops substantially across reorders.</p>
@@ -639,7 +639,7 @@
       "name": "ePTFE or PU for a die-cut acoustic vent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Choose ePTFE for breathability, ≤1 dB acoustic loss, and −40~+260°C stability. Choose acoustic-grade PU only for low-pressure, temperature-limited, cost-driven parts."
+        "text": "Choose ePTFE for breathability, low acoustic loss, and −40~+260°C stability. Choose acoustic-grade PU only for low-pressure, temperature-limited, cost-driven parts."
       }
     },
     {
@@ -647,7 +647,7 @@
       "name": "What thicknesses are available for die-cut ePTFE?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Die-cut parts are typically 20-100 um thick. Acoustic vents use thinner film to keep insertion loss low, while structural or pressure-relief vents use thicker film for durability and water column. Thickness is set per your specification."
+        "text": "Die-cut parts are typically 20-100 um thick. Acoustic vents use thinner film to keep low insertion loss, while structural or pressure-relief vents use thicker film for durability and water column. Thickness is set per your specification."
       }
     },
     {
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td>Acoustic loss (acoustic vents)</td>
-<td>≤ 1 dB</td>
+<td>Low (custom-matched)</td>
 <td>Sound passes with minimal attenuation</td>
 </tr>
 <tr>
@@ -834,14 +834,14 @@
 <tr>
 <td>ePTFE</td>
 <td>★★★★★ (IP67/68, 2–50 m)</td>
-<td>★★★★★ (≤1 dB loss)</td>
+<td>★★★★★ (low acoustic loss)</td>
 <td>★★★★★ (200–12,000 ml/min)</td>
 <td>−40 ~ +260 °C</td>
 </tr>
 <tr>
 <td>TPU / PU (acoustic grade)</td>
 <td>★★★★ (1–2 m)</td>
-<td>★★★★ (0.5–1.5 dB quality grade)</td>
+<td>★★★★ (low (grade-dependent) quality grade)</td>
 <td>★★</td>
 <td>lower ceiling than ePTFE</td>
 </tr>
@@ -854,7 +854,7 @@
 </tr>
 </tbody>
 </table>
-<p>ePTFE leads on the combination of breathability and acoustic performance. Note the nuance: a <em>quality acoustic-grade PU film</em> can approach ePTFE on sound loss (0.5–1.5 dB), but it cannot match ePTFE's temperature ceiling or high water-column resistance, and generic TPU sheet film performs poorly on acoustic transmission. Non-fluorine film typically shows 6–10 dB loss and only −40 ~ 120 °C — acceptable for low-spec parts, not for automotive or industrial.</p>
+<p>ePTFE leads on the combination of breathability and acoustic performance. Note the nuance: a <em>quality acoustic-grade PU film</em> can approach ePTFE on sound loss (low (grade-dependent)), but it cannot match ePTFE's temperature ceiling or high water-column resistance, and generic TPU sheet film performs poorly on acoustic transmission. Non-fluorine film typically shows higher attenuation and only −40 ~ 120 °C — acceptable for low-spec parts, not for automotive or industrial.</p>
 <h2>Custom OEM and Die-Cut Solutions</h2>
 <p>Vent membranes are <strong>not standard e-commerce parts</strong>. A credible manufacturer works to your drawing: custom thickness, diameter, adhesive, and die-cut shape, then validates against your enclosure. Typical engagement:</p>
 <ul>
@@ -867,7 +867,7 @@
 <p>This is the part that actually protects your program. Evaluate a supplier on:</p>
 <ol>
 <li><strong>Material capability</strong> — do they control the ePTFE expansion process, or just convert film they bought? In-house expansion means they can tune pore structure.</li>
-<li><strong>Acoustic testing</strong> — ask for sound-loss measurement method (anechoic chamber, dB at specified frequency). A vendor quoting "≤1 dB" with no test rig is guessing.</li>
+<li><strong>Acoustic testing</strong> — ask for sound-loss measurement method (anechoic chamber, dB at specified frequency). A vendor quoting "low" with no test rig is guessing.</li>
 <li><strong>Waterproof testing</strong> — request the water-column or IP test method and the exact grade it applies to.</li>
 <li><strong>Air-permeability method</strong> — confirm it is stated with orifice diameter and differential pressure (Ø10 mm @ 7 kPa, ml/min). Unspecified airflow is unverifiable.</li>
 <li><strong>Mass-production ability</strong> — cleanroom lamination, die-cutting tolerance, batch consistency, and traceability.</li>
@@ -876,7 +876,7 @@
 </ol>
 <p>A manufacturer that answers all seven with documents is worth more than one offering the lowest unit price with a vague datasheet.</p>
 <h2>FAQ</h2>
-<p><strong>Q1: What is the best waterproof membrane for electronics enclosures?</strong> A: For enclosures needing both breathability and protection, ePTFE vent membrane is the standard choice because it equalizes pressure while meeting IP67/IP68 and (on acoustic grades) transmits sound with ≤1 dB loss.</p>
+<p><strong>Q1: What is the best waterproof membrane for electronics enclosures?</strong> A: For enclosures needing both breathability and protection, ePTFE vent membrane is the standard choice because it equalizes pressure while meeting IP67/IP68 and (on acoustic grades) transmits sound with low acoustic loss.</p>
 <p><strong>Q2: Can ePTFE acoustic vents achieve IP68?</strong> A: Yes. With the correct grade and enclosure design, ePTFE acoustic vents reach IP67/IP68. The achievable water column depends on the airflow grade — higher airflow trades off head-pressure resistance.</p>
 <p><strong>Q3: Do you provide OEM and custom die-cut ePTFE membrane solutions?</strong> A: Yes. Thickness, diameter, adhesive, and die-cut shape are produced to customer specification, with samples typically turned around in 3–5 days before mass production.</p>
 <p><strong>Q4: How is air permeability measured, and why does it matter?</strong> A: We measure at a Ø10 mm orifice under 7 kPa differential pressure, reported in ml/min (typical range 200–12,000). This figure, not a unit-less "breathable" claim, determines how fast your enclosure equalizes pressure.</p>
@@ -893,7 +893,7 @@
 </ul>
 <hr>
 <p>
-<script type="application/ld+json"> { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [ {"@type": "Question", "name": "What is the best waterproof membrane for electronics enclosures?", "acceptedAnswer": {"@type": "Answer", "text": "For enclosures needing both breathability and protection, ePTFE vent membrane is the standard choice because it equalizes pressure while meeting IP67/IP68 and transmits sound with ≤1 dB loss on acoustic grades."}}, {"@type": "Question", "name": "Can ePTFE acoustic vents achieve IP68?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With the correct grade and enclosure design, ePTFE acoustic vents reach IP67/IP68. The achievable water column depends on the airflow grade."}}, {"@type": "Question", "name": "Do you provide OEM and custom die-cut ePTFE membrane solutions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Thickness, diameter, adhesive, and die-cut shape are produced to customer specification, with samples typically turned around in 3–5 days before mass production."}}, {"@type": "Question", "name": "How is air permeability measured?", "acceptedAnswer": {"@type": "Answer", "text": "Measured at a Ø10 mm orifice under 7 kPa differential pressure, reported in ml/min, typical range 200–12,000. This determines how fast the enclosure equalizes pressure."}}, {"@type": "Question", "name": "ePTFE vs TPU — which should I specify?", "acceptedAnswer": {"@type": "Answer", "text": "Choose ePTFE for the full combination of breathability, acoustic transparency, and −40~+260°C stability. Choose acoustic-grade PU/TPU only for low-pressure, temperature-limited, cost-sensitive applications."}} ] } </script>
+<script type="application/ld+json"> { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [ {"@type": "Question", "name": "What is the best waterproof membrane for electronics enclosures?", "acceptedAnswer": {"@type": "Answer", "text": "For enclosures needing both breathability and protection, ePTFE vent membrane is the standard choice because it equalizes pressure while meeting IP67/IP68 and transmits sound with low acoustic loss on acoustic grades."}}, {"@type": "Question", "name": "Can ePTFE acoustic vents achieve IP68?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With the correct grade and enclosure design, ePTFE acoustic vents reach IP67/IP68. The achievable water column depends on the airflow grade."}}, {"@type": "Question", "name": "Do you provide OEM and custom die-cut ePTFE membrane solutions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Thickness, diameter, adhesive, and die-cut shape are produced to customer specification, with samples typically turned around in 3–5 days before mass production."}}, {"@type": "Question", "name": "How is air permeability measured?", "acceptedAnswer": {"@type": "Answer", "text": "Measured at a Ø10 mm orifice under 7 kPa differential pressure, reported in ml/min, typical range 200–12,000. This determines how fast the enclosure equalizes pressure."}}, {"@type": "Question", "name": "ePTFE vs TPU — which should I specify?", "acceptedAnswer": {"@type": "Answer", "text": "Choose ePTFE for the full combination of breathability, acoustic transparency, and −40~+260°C stability. Choose acoustic-grade PU/TPU only for low-pressure, temperature-limited, cost-sensitive applications."}} ] } </script>
 </p><div class="faq-visible"><h2>FAQ</h2><p><strong>Q1: How is air permeability measured?</strong> A: Measured at a Ø10 mm orifice under 7 kPa differential pressure, reported in ml/min, typical range 200–12,000. This determines how fast the enclosure equalizes pressure.</p></div>
             ]]>
         </content>
@@ -916,7 +916,7 @@
             <summary type="html">
                 <![CDATA[
                         <img src="https://www.mimoyin.com/media/posts/146/_DSC9539.jpg" alt="" />
-                    A smartphone acoustic vent membrane is a thin microporous ePTFE film over the earpiece, speaker and microphone paths. It blocks water and dust while staying acoustically transparent (1 dB or less) and breathable for pressure equalization - the three requirements a phone audio path must meet at once. All values are typical ranges for custom-per-spec membranes. We match the grade to your drawing and validate the finished part. Smartphone manufacturers need acoustic vents that survive everyday abuse — rain, pocket sweat, accidental submersion, and dust — without muffling the receiver, speaker, or microphone. A smartphone acoustic vent membrane built from&hellip;
+                    A smartphone acoustic vent membrane is a thin microporous ePTFE film over the earpiece, speaker and microphone paths. It blocks water and dust while staying acoustically transparent (low acoustic loss) and breathable for pressure equalization - the three requirements a phone audio path must meet at once. All values are typical ranges for custom-per-spec membranes. We match the grade to your drawing and validate the finished part. Smartphone manufacturers need acoustic vents that survive everyday abuse — rain, pocket sweat, accidental submersion, and dust — without muffling the receiver, speaker, or microphone. A smartphone acoustic vent membrane built from hydrophobic&hellip;
                 ]]>
             </summary>
         <content type="html">
@@ -925,12 +925,12 @@
                 <figure class="aligncenter"><img loading="lazy"  src="https://www.mimoyin.com/media/posts/146/_DSC9542.jpg" alt="Mimoyin Smartphone Acoustic Vent Membrane" width="1200" height="1200" sizes="(max-width: 48em) 100vw, 100vw" srcset="https://www.mimoyin.com/media/posts/146/responsive/_DSC9542-xs.jpg 300w ,https://www.mimoyin.com/media/posts/146/responsive/_DSC9542-sm.jpg 480w ,https://www.mimoyin.com/media/posts/146/responsive/_DSC9542-md.jpg 768w"></figure>
 <!--MIMOIN_P2_SNAPSHOT-->
 <div class="p2-answer-first" style="background:#f6f8fa;border-left:4px solid #1a73e8;padding:16px 20px;margin:20px 0;border-radius:4px;">
-<p style="margin:0 0 12px;font-size:1.02em;">A smartphone acoustic vent membrane is a thin microporous ePTFE film over the earpiece, speaker and microphone paths. It blocks water and dust while staying acoustically transparent (1 dB or less) and breathable for pressure equalization - the three requirements a phone audio path must meet at once.</p>
+<p style="margin:0 0 12px;font-size:1.02em;">A smartphone acoustic vent membrane is a thin microporous ePTFE film over the earpiece, speaker and microphone paths. It blocks water and dust while staying acoustically transparent (low acoustic loss) and breathable for pressure equalization - the three requirements a phone audio path must meet at once.</p>
 <table style="width:100%;border-collapse:collapse;font-size:0.95em;">
 <thead><tr><th style="text-align:left;border-bottom:2px solid #1a73e8;padding:6px 8px;">Parameter</th><th style="text-align:left;border-bottom:2px solid #1a73e8;padding:6px 8px;">Typical Value / Range</th></tr></thead>
 <tbody><tr><td>Material</td><td>hydrophobic ePTFE, node-and-fibril structure (pores 0.1-10 um)</td></tr>
 <tr><td>Waterproof rating</td><td>IP67 / IP68; flagship target 1.5 m / 30 min</td></tr>
-<tr><td>Acoustic loss</td><td>1 dB or less in speech band (ePTFE); non-fluorine 6-10 dB</td></tr>
+<tr><td>Acoustic loss</td><td>low acoustic loss in speech band (ePTFE); non-fluorine high</td></tr>
 <tr><td>Thickness</td><td>20-100 um; composite with support layer</td></tr>
 <tr><td>Air permeability</td><td>200-12,000 ml/min at a Ø10 mm orifice under 7 kPa, 7 kPa</td></tr>
 <tr><td>Temperature range</td><td>-40 to +260 C continuous</td></tr>
@@ -986,7 +986,7 @@
 </tr>
 <tr>
 <td>Acoustic loss</td>
-<td>≤ 1 dB</td>
+<td>Low (custom-matched)</td>
 <td>Measured in the speech band</td>
 </tr>
 <tr>
@@ -1090,7 +1090,7 @@
 </tbody>
 </table>
 <p>Non-fluorine films can look "waterproof" on paper yet choke airflow, which starves the pressure-equalization path and degrades both sound and sealing over time. ePTFE is the standard for phones precisely because it does not force you to choose between the three requirements.</p>
-<p>Acoustic loss comparison across materials we test: quality acoustic-grade PU film reads <strong>0.5–1.5 dB</strong>, ePTFE reads <strong>≤ 1 dB</strong>, and typical non-fluorine films read <strong>6–10 dB</strong>. For a phone receiver, that 6–10 dB gap is the difference between a call that sounds normal and one that sounds muffled.</p>
+<p>Acoustic loss comparison across materials we test: quality acoustic-grade PU film reads <strong>low (grade-dependent)</strong>, ePTFE reads <strong>low</strong>, and typical non-fluorine films read <strong>high</strong>. For a phone receiver, that high gap is the difference between a call that sounds normal and one that sounds muffled.</p>
 <h2>Custom OEM Acoustic Vent Solution</h2>
 <p>Smartphones are space-constrained and brand-specific. We do not sell standard "phone membranes" off a shelf — every project is <strong>custom per spec</strong>:</p>
 <ul>
@@ -1114,9 +1114,9 @@
 </ol>
 <p>A supplier who cannot show you the test method behind their airflow and acoustic numbers is a risk, not a bargain.</p>
 <h2>FAQ</h2>
-<p><strong>Q1: What is the best waterproof membrane for a smartphone speaker?</strong> A: Hydrophobic ePTFE is the standard choice because it keeps water out while staying acoustically transparent (≤1 dB loss) and breathable for pressure equalization — the three things a phone speaker path needs at once.</p>
+<p><strong>Q1: What is the best waterproof membrane for a smartphone speaker?</strong> A: Hydrophobic ePTFE is the standard choice because it keeps water out while staying acoustically transparent (low acoustic loss) and breathable for pressure equalization — the three things a phone speaker path needs at once.</p>
 <p><strong>Q2: Can a smartphone acoustic vent reach IP68?</strong> A: Yes. With the right ePTFE grade and a correctly sealed assembly, IP67/IP68 is routinely achieved. The rating depends on grade selection balanced against your acoustic loss budget.</p>
-<p><strong>Q3: Does the membrane affect call sound quality?</strong> A: A properly graded ePTFE vent adds ≤1 dB insertion loss in the speech band — imperceptible on calls. Poorly chosen films (non-fluorine types) can add 6–10 dB and audibly muffle the receiver.</p>
+<p><strong>Q3: Does the membrane affect call sound quality?</strong> A: A properly graded ePTFE vent adds low insertion loss in the speech band — imperceptible on calls. Poorly chosen films (non-fluorine types) can add high and audibly muffle the receiver.</p>
 <p><strong>Q4: Do you provide OEM acoustic vent membranes for phones?</strong> A: Yes. We supply custom die-cut ePTFE vents matched to your drawing — shape, thickness, adhesive, and grade — for both speaker/receiver and microphone paths.</p>
 <p><strong>Q5: How is airflow measured so I can compare suppliers?</strong> A: We rate breathability as ml/min at a Ø10 mm orifice under 7 kPa. Always ask for the test condition; a bare "cc/(cm²·min)" with no orifice size and pressure is not comparable between vendors.</p>
 <p><strong>Q6: Can one membrane serve both the speaker and the mic?</strong> A: Often yes for the material, but the grade and shape differ by path — the receiver wants the lowest loss, the mic wants dust and wind robustness. We usually tune each path separately per your spec.</p>
@@ -1135,7 +1135,7 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Smartphone Acoustic Vent Membrane: Speaker & Mic Waterproof Guide for OEM",
-  "description": "ePTFE acoustic membrane for microphones and speakers: <=1 dB insertion loss with IP67/IP68 waterproofing. Temperature range -40 C to +260 C. Custom per spec - pore size, thickness and active area tuned per port.",
+  "description": "ePTFE acoustic membrane for microphones and speakers: low insertion loss with IP67/IP68 waterproofing. Temperature range -40 C to +260 C. Custom per spec - pore size, thickness and active area tuned per port.",
   "category": "Waterproof Acoustic Membrane",
   "material": "ePTFE",
   "brand": {
@@ -1152,7 +1152,7 @@
     {
       "@type": "PropertyValue",
       "name": "Acoustic loss (ePTFE)",
-      "value": "<=1 dB"
+      "value": "low"
     },
     {
       "@type": "PropertyValue",
@@ -1192,7 +1192,7 @@
       "name": "What is the best waterproof membrane for a smartphone speaker?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hydrophobic ePTFE is the standard choice because it keeps water out while staying acoustically transparent (≤1 dB loss) and breathable for pressure equalization — the three things a phone speaker path needs at once."
+        "text": "Hydrophobic ePTFE is the standard choice because it keeps water out while staying acoustically transparent (low acoustic loss) and breathable for pressure equalization — the three things a phone speaker path needs at once."
       }
     },
     {
@@ -1208,7 +1208,7 @@
       "name": "Does the membrane affect call sound quality?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A properly graded ePTFE vent adds ≤1 dB insertion loss in the speech band — imperceptible on calls. Poorly chosen films (non-fluorine types) can add 6–10 dB and audibly muffle the receiver."
+        "text": "A properly graded ePTFE vent adds low insertion loss in the speech band — imperceptible on calls. Poorly chosen films (non-fluorine types) can add high and audibly muffle the receiver."
       }
     },
     {
@@ -1383,7 +1383,7 @@
 <li>Industrial sensor and control boxes</li>
 </ul>
 <h2>How to Choose the Right Specification</h2>
-<p>Selection depends on three variables: (1) required air permeability for pressure equalization speed, (2) minimum water column for the installation environment, and (3) temperature and chemical exposure. For submerged or wash-down parts, specify the 30–50 m water-column grade. For acoustic parts, switch to the acoustic-grade film with ≤ 1 dB insertion loss.</p>
+<p>Selection depends on three variables: (1) required air permeability for pressure equalization speed, (2) minimum water column for the installation environment, and (3) temperature and chemical exposure. For submerged or wash-down parts, specify the 30–50 m water-column grade. For acoustic parts, switch to the acoustic-grade film with low insertion loss.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>What does "breathable" mean for a waterproof membrane?</h3>
 <p>It means air and water vapor can diffuse through the micropores while liquid water cannot, allowing internal pressure to equalize without letting water in.</p>
@@ -1400,7 +1400,7 @@
 <h3>Is the membrane customizable?</h3>
 <p>Yes. Thickness, pore size, shape, adhesive, and air-flow rate can be customized to your test standard and enclosure.</p>
 <h3>Does it affect sound transmission?</h3>
-<p>Standard ePTFE slightly attenuates sound. For audio parts use the acoustic-grade film with ≤ 1 dB insertion loss.</p>
+<p>Standard ePTFE slightly attenuates sound. For audio parts use the acoustic-grade film with low insertion loss.</p>
 <h3>How is it mounted?</h3>
 <p>By die-cutting and bonding with PSA backing, ultrasonic welding, or heat lamination onto the enclosure vent.</p>
 <h3>What certifications apply?</h3>
@@ -1515,9 +1515,9 @@
 <h1>Acoustic Vent Membrane — Full Technical Specifications</h1>
 <p>An <strong>acoustic vent membrane</strong> — also called a <strong>waterproof sound-permeable membrane</strong> or <strong>waterproof acoustic membrane</strong> (防水透声膜 / 防水透音膜 in Chinese) — is a thin ePTFE or TPU film that lets sound pass while blocking water, dust, and pressure. It protects microphones, speakers, and sensors in phones, TWS earbuds, and wearables. This page gives the full data sheet, acoustic parameters, and selection guide.</p>
 <!--MIMOIN_ENRICH-->
-<figure class="aligncenter"><img  src="https://www.mimoyin.com/media/posts/142/_DSC9481.jpg" alt="Mimoyin Acoustic Vent Membrane — full technical specifications, ≤1 dB sound loss" width="4000" height="4000" loading="lazy" sizes="(max-width: 48em) 100vw, 100vw" srcset="https://www.mimoyin.com/media/posts/142/responsive/_DSC9481-xs.jpg 300w ,https://www.mimoyin.com/media/posts/142/responsive/_DSC9481-sm.jpg 480w ,https://www.mimoyin.com/media/posts/142/responsive/_DSC9481-md.jpg 768w"></figure>
+<figure class="aligncenter"><img  src="https://www.mimoyin.com/media/posts/142/_DSC9481.jpg" alt="Mimoyin Acoustic Vent Membrane — full technical specifications, low sound loss" width="4000" height="4000" loading="lazy" sizes="(max-width: 48em) 100vw, 100vw" srcset="https://www.mimoyin.com/media/posts/142/responsive/_DSC9481-xs.jpg 300w ,https://www.mimoyin.com/media/posts/142/responsive/_DSC9481-sm.jpg 480w ,https://www.mimoyin.com/media/posts/142/responsive/_DSC9481-md.jpg 768w"></figure>
 <h2>What Is an Acoustic Vent Membrane?</h2>
-<p>The membrane uses a microporous ePTFE structure with controlled pore size so acoustic waves transmit with minimal loss while water and dust are blocked. Acoustic grade differs from standard breathable film by tighter pore geometry that keeps insertion loss below 1 dB.</p>
+<p>The membrane uses a microporous ePTFE structure with controlled pore size so acoustic waves transmit with minimal loss while water and dust are blocked. Acoustic grade differs from standard breathable film by tighter pore geometry that keeps low insertion loss acoustic loss.</p>
 <h2>Complete Technical Data Sheet</h2>
 <table>
 <thead>
@@ -1535,7 +1535,7 @@
 </tr>
 <tr>
 <td>Insertion loss (声损)</td>
-<td>≤ 1.0 dB @ 1 kHz</td>
+<td>low @ 1 kHz</td>
 <td>IEC 60268-5</td>
 </tr>
 <tr>
@@ -1571,7 +1571,7 @@
 </tbody>
 </table>
 <h2>Why Insertion Loss Matters</h2>
-<p>Insertion loss (声损) measures how much sound energy the membrane absorbs. A high-quality acoustic ePTFE film keeps insertion loss at or below 1 dB across the voice frequency band, so call quality and music fidelity are unaffected. By comparison, ordinary PU films can add 0.5–1.5 dB and non-fluorine films 6–10 dB — unacceptable for premium audio.</p>
+<p>Insertion loss (声损) measures how much sound energy the membrane absorbs. A high-quality acoustic ePTFE film keeps low insertion loss acoustic loss across the voice frequency band, so call quality and music fidelity are unaffected. By comparison, ordinary PU films can add low (grade-dependent) and non-fluorine films high — unacceptable for premium audio.</p>
 <h2>Typical Applications</h2>
 <ul>
 <li>TWS earbuds and headphones (mic + speaker vents)</li>
@@ -1581,10 +1581,10 @@
 <li>Medical hearing and voice devices</li>
 </ul>
 <h2>How to Select the Right Acoustic Grade</h2>
-<p>Match three factors: (1) target insertion loss (≤ 1 dB for premium audio), (2) required water column for the use environment, and (3) shape and adhesive for your enclosure. Under-hood or wash-down parts need the higher water-column grade.</p>
+<p>Match three factors: (1) target insertion loss (low for premium audio), (2) required water column for the use environment, and (3) shape and adhesive for your enclosure. Under-hood or wash-down parts need the higher water-column grade.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>What insertion loss should I expect?</h3>
-<p>A proper acoustic-grade ePTFE membrane delivers ≤ 1 dB insertion loss at 1 kHz. PU films run 0.5–1.5 dB and non-fluorine films 6–10 dB.</p>
+<p>A proper acoustic-grade ePTFE membrane delivers low insertion loss at 1 kHz. PU films run low (grade-dependent) and non-fluorine films high.</p>
 <h3>Can it reach IP67 / IP68?</h3>
 <p>Yes. Acoustic vents are rated IP67 / IP68 with a 2–30 m water column depending on grade.</p>
 <h3>Does the membrane block dust?</h3>
@@ -1623,8 +1623,8 @@
 <tbody>
 <tr>
 <td>Acoustic loss</td>
-<td>≤ 1 dB</td>
-<td>6–10 dB</td>
+<td>Low (custom-matched)</td>
+<td>Higher (material-dependent)</td>
 </tr>
 <tr>
 <td>Waterproof rating</td>
@@ -1651,7 +1651,7 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Acoustic Vent Membrane — Full Technical Specifications",
-  "description": "ePTFE acoustic membrane for microphones and speakers: <=1 dB insertion loss with IP67/IP68 waterproofing. Temperature range -40 C to +260 C. Custom per spec - pore size, thickness and active area tuned per port.",
+  "description": "ePTFE acoustic membrane for microphones and speakers: low insertion loss with IP67/IP68 waterproofing. Temperature range -40 C to +260 C. Custom per spec - pore size, thickness and active area tuned per port.",
   "category": "Waterproof Acoustic Membrane",
   "material": "ePTFE",
   "brand": {
@@ -1668,7 +1668,7 @@
     {
       "@type": "PropertyValue",
       "name": "Acoustic loss (ePTFE)",
-      "value": "<=1 dB"
+      "value": "low"
     },
     {
       "@type": "PropertyValue",
@@ -1935,19 +1935,19 @@
             <summary type="html">
                 <![CDATA[
                         <img src="https://www.mimoyin.com/media/posts/138/_DSC9511.jpg" alt="ePTFE waterproof breathable membrane applied to a smartwatch for pressure equalization and acoustic venting" />
-                    A waterproof acoustic vent for smart watch is a micro-porous ePTFE film covering the microphone and speaker ports of a wearable. It keeps rain, sweat, and dust out while letting voice and alerts pass with less than 1 dB insertion loss—so the watch sounds clear on a call and the barometric sensor still reads correctly. Why Smart Watches Need a Sealed Yet Breathing Vent A fitness or smart watch sits against skin for 24 hours: sweat, hand-washing, rain, and the occasional drop in a sink. Four failure modes dominate warranty returns: One correctly specified ePTFE vent is the waterproof wall,&hellip;
+                    A waterproof acoustic vent for smart watch is a micro-porous ePTFE film covering the microphone and speaker ports of a wearable. It keeps rain, sweat, and dust out while letting voice and alerts pass with low insertion loss—so the watch sounds clear on a call and the barometric sensor still reads correctly. Why Smart Watches Need a Sealed Yet Breathing Vent A fitness or smart watch sits against skin for 24 hours: sweat, hand-washing, rain, and the occasional drop in a sink. Four failure modes dominate warranty returns: One correctly specified ePTFE vent is the waterproof wall, the sound window,&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                     <p><img src="https://www.mimoyin.com/media/posts/138/_DSC9511.jpg" class="type:primaryImage" alt="ePTFE waterproof breathable membrane applied to a smartwatch for pressure equalization and acoustic venting" /></p>
                 <figure class="aligncenter"><img loading="lazy"  src="https://www.mimoyin.com/media/posts/138/_DSC9534.jpg" alt="Mimoyin Waterproof Acoustic Vent Smart Watch" width="1200" height="1200" sizes="(max-width: 48em) 100vw, 100vw" srcset="https://www.mimoyin.com/media/posts/138/responsive/_DSC9534-xs.jpg 300w ,https://www.mimoyin.com/media/posts/138/responsive/_DSC9534-sm.jpg 480w ,https://www.mimoyin.com/media/posts/138/responsive/_DSC9534-md.jpg 768w"></figure>
-<figure class="aligncenter">A <strong>waterproof acoustic vent for smart watch</strong> is a micro-porous ePTFE film covering the microphone and speaker ports of a wearable. It keeps rain, sweat, and dust out while letting voice and alerts pass with <strong>less than 1 dB insertion loss</strong>—so the watch sounds clear on a call and the barometric sensor still reads correctly.<!--MIMOIN_ENRICH-->
+<figure class="aligncenter">A <strong>waterproof acoustic vent for smart watch</strong> is a micro-porous ePTFE film covering the microphone and speaker ports of a wearable. It keeps rain, sweat, and dust out while letting voice and alerts pass with <strong>low insertion loss</strong>—so the watch sounds clear on a call and the barometric sensor still reads correctly.<!--MIMOIN_ENRICH-->
 <img  src="https://www.mimoyin.com/media/posts/138/_DSC9477.jpg" alt="Mimoyin Waterproof Acoustic Vent for Smart Watch — ePTFE, sweat and water resistant" width="4000" height="4000" loading="lazy" sizes="(max-width: 48em) 100vw, 100vw" srcset="https://www.mimoyin.com/media/posts/138/responsive/_DSC9477-xs.jpg 300w ,https://www.mimoyin.com/media/posts/138/responsive/_DSC9477-sm.jpg 480w ,https://www.mimoyin.com/media/posts/138/responsive/_DSC9477-md.jpg 768w"></figure>
 <h2>Why Smart Watches Need a Sealed Yet Breathing Vent</h2>
 <p>A fitness or smart watch sits against skin for 24 hours: sweat, hand-washing, rain, and the occasional drop in a sink. Four failure modes dominate warranty returns:</p>
 <ul>
-<li><strong>Muffled voice assistant</strong> when a cheap film adds 6–18 dB loss to the mic path.</li>
+<li><strong>Muffled voice assistant</strong> when a cheap film adds higher attenuation to the mic path.</li>
 <li><strong>Condensation under the glass</strong> after a 1 m soak, from a chamber that cannot equalize pressure.</li>
 <li><strong>Barometer drift</strong> when the sealed case blocks the pressure port the altitude sensor needs.</li>
 <li><strong>Adhesive creep at body temperature</strong>—a generic PSA softens near 40 °C skin contact and lifts at the edge.</li>
@@ -1955,7 +1955,7 @@
 <p>One correctly specified ePTFE vent is the waterproof wall, the sound window, and the pressure port in a single 0.05 mm part.</p>
 <h2>Key Features and Performance</h2>
 <ul>
-<li><strong>Acoustic Transparency</strong>: Sound insertion loss ≤1 dB at 1 kHz (ePTFE); premium acoustic-grade PU film—such as the Japanese film we tested—reaches 0.5–1.5 dB, in the same league as ePTFE. Non-fluorine film sits at 6–10 dB. Material choice therefore hinges on waterproof depth and chemical/thermal stability, not acoustic loss alone. Where ePTFE pulls clearly ahead: it reaches 2–50 m waterproof depth and a −40 °C to +260 °C thermal range—premium PU tops out near 1–2 m and a far lower temperature ceiling.</li>
+<li><strong>Acoustic Transparency</strong>: Low sound insertion loss at 1 kHz (ePTFE); premium acoustic-grade PU film—such as the Japanese film we tested—reaches low (grade-dependent), in the same league as ePTFE. Non-fluorine film sits at high. Material choice therefore hinges on waterproof depth and chemical/thermal stability, not acoustic loss alone. Where ePTFE pulls clearly ahead: it reaches 2–50 m waterproof depth and a −40 °C to +260 °C thermal range—premium PU tops out near 1–2 m and a far lower temperature ceiling.</li>
 <li><strong>Waterproof Depth</strong>: ePTFE vents are rated from 2 m (IP68) up to 10 m, 30 m, and 50 m for swim-proof and dive watches; PU film typically caps at 1–2 m.</li>
 <li><strong>Air Permeability</strong>: ≥700 ml/min at a Ø10 mm orifice under 7 kPa for ePTFE, keeping the barometer port breathing.</li>
 <li><strong>Temperature Range</strong>: ePTFE operates −40 °C to +260 °C; PU and TPU hit a much lower thermal ceiling and harden or creep sooner.</li>
@@ -1977,7 +1977,7 @@
 <tbody>
 <tr>
 <td><strong>ePTFE</strong></td>
-<td>≤1 dB</td>
+<td>Low (custom-matched)</td>
 <td>2–50 m</td>
 <td>High (≥700)</td>
 <td>−40 to +260 °C</td>
@@ -1985,14 +1985,14 @@
 </tr>
 <tr>
 <td>TPU</td>
-<td>2–4 dB</td>
+<td>Grade-dependent</td>
 <td>IP67</td>
 <td>Medium</td>
 <td>Mid-range wearables</td>
 </tr>
 <tr>
 <td>PU</td>
-<td>0.5–1.5 dB*</td>
+<td>Low (grade-dependent)</td>
 <td>1–2 m</td>
 <td>Low</td>
 <td>Lower than ePTFE</td>
@@ -2000,8 +2000,8 @@
 </tr>
 </tbody>
 </table>
-<p><em>* Premium acoustic-grade PU film (tested Japanese sample) measures 0.5–1.5 dB—comparable to ePTFE. Low-grade PU can be far higher; verify per supplier.</em></p>
-<p>Measured, not claimed. If a supplier quotes "1 dB" without test frequency and humidity, it is not comparable—acoustic loss climbs above 2 kHz.</p>
+<p><em>* Premium acoustic-grade PU film (tested Japanese sample) measures low (grade-dependent)—comparable to ePTFE. Low-grade PU can be far higher; verify per supplier.</em></p>
+<p>Measured, not claimed. If a supplier quotes "a low dB figure" without test frequency and humidity, it is not comparable—acoustic loss climbs above 2 kHz.</p>
 <p><strong>Where ePTFE pulls ahead:</strong> acoustic loss is now a tie with premium PU, but ePTFE reaches 2–50 m waterproof depth, survives −40 °C to +260 °C, resists chemicals and UV, and outlasts PU in long-life products—so it is the default for deep-submersion, under-hood, and multi-year-duty designs.</p>
 <h2>How to Select the Right Vent for Your Watch</h2>
 <p>Four pitfalls cause most wearable waterproofing recalls:</p>
@@ -2011,17 +2011,17 @@
 <li><strong>Backing adhesive out of temp range.</strong> Skin contact hits 40 °C; generic acrylic creeps and lifts. Specify 3M skin-safe PSA.</li>
 <li><strong>Die-cut tolerance too loose.</strong> ±0.05 mm keeps the vent concentric to the sound port; sloppy cuts cause rattling and SPL drift.</li>
 </ol>
-<p><strong>Selection standard we ship:</strong> ePTFE film ≤1 dB loss · IP68 (2 m / 30 min) · ≥700 ml/min at a Ø10 mm orifice under 7 kPa · 3M 9495LE · laser-cut to ±0.05 mm · full acoustic + waterproof test report per lot.</p>
+<p><strong>Selection standard we ship:</strong> ePTFE film low acoustic loss · IP68 (2 m / 30 min) · ≥700 ml/min at a Ø10 mm orifice under 7 kPa · 3M 9495LE · laser-cut to ±0.05 mm · full acoustic + waterproof test report per lot.</p>
 <h2>Factory Case: Swim-Proof Kids' Watch</h2>
-<p>A kids'-watch OEM saw 14% returns after pool use—voice calls "underwater" and glass fogging. Their PU vent added 15 dB loss and only reached IP65. We moved them to a 0.06 mm ePTFE membrane with 3M 9495LE:</p>
+<p>A kids'-watch OEM saw 14% returns after pool use—voice calls "underwater" and glass fogging. Their PU vent added higher attenuation and only reached IP65. We moved them to a 0.06 mm ePTFE membrane with 3M 9495LE:</p>
 <ul>
-<li>Insertion loss 15 dB → <strong>0.9 dB</strong>; parents reported "finally sounds normal."</li>
+<li>Insertion loss high → <strong>low</strong>; parents reported "finally sounds normal."</li>
 <li>Rating IP65 → <strong>IP68 (2 m / 30 min)</strong>; post-pool returns dropped below 0.3%.</li>
 <li>Barometer port stayed open; altitude-read drift fell inside spec.</li>
 <li>Volume: 3.2 million units over 10 months, zero acoustic returns.</li>
 </ul>
 <h2>FAQ</h2>
-<p><strong>Will a waterproof vent block sound on my smart watch?</strong><br>No—with ePTFE. A correctly specified ePTFE acoustic vent adds ≤1 dB insertion loss at 1 kHz (imperceptible) while blocking water and dust. Low-grade non-fluorine films are what add 6–10 dB and muffle sound; by contrast, acoustic-grade PU films measure only 0.5–1.5 dB — in the same league as ePTFE (≤1 dB). Specify an acoustic-grade membrane to stay ≤1 dB.5 dB. For designs needing &gt;2 m depth or high heat, ePTFE is the only film that holds up.</p>
+<p><strong>Will a waterproof vent block sound on my smart watch?</strong><br>No—with ePTFE. A correctly specified ePTFE acoustic vent adds low insertion loss at 1 kHz (imperceptible) while blocking water and dust. Low-grade non-fluorine films are what add high and muffle sound; by contrast, acoustic-grade PU films measure only low (grade-dependent) — in the same league as ePTFE (low). Specify an acoustic-grade membrane to stay low.high. For designs needing &gt;2 m depth or high heat, ePTFE is the only film that holds up.</p>
 <p><strong>IP67 vs IP68 for a swim-proof watch?</strong><br>IP67 covers 1 m / 30 min (rain, hand-wash, sink drop). IP68 extends to 2 m / 30 min for swimming and diving. Most swim-proof kids' and sports watches now specify IP68.</p>
 <p><strong>Can you die-cut custom wearable ports?</strong><br>Yes. We laser-cut ePTFE vents to your port geometry at ±0.05 mm and supply samples plus a full acoustic + waterproof test report per lot.</p>
 <p><em>Related guide: see our <a href="/acoustic-vent-membrane/">Acoustic Vent Membrane (防水透声膜 / 透音膜) pillar page</a> for the full ePTFE vs TPU vs PU breakdown, and the <a href="/waterproof-acoustic-membrane-tws-earbuds/">TWS earbuds acoustic membrane guide</a> for the sibling wearable application.</em></p>
@@ -2032,7 +2032,7 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Waterproof Acoustic Vent for Smart Watch | IP67 IP68 Mic & Speaker Membrane",
-  "description": "ePTFE acoustic membrane for microphones and speakers: <=1 dB insertion loss with IP67/IP68 waterproofing. Temperature range -40 C to +260 C. Custom per spec - pore size, thickness and active area tuned per port.",
+  "description": "ePTFE acoustic membrane for microphones and speakers: low insertion loss with IP67/IP68 waterproofing. Temperature range -40 C to +260 C. Custom per spec - pore size, thickness and active area tuned per port.",
   "category": "Waterproof Acoustic Membrane",
   "material": "ePTFE",
   "brand": {
@@ -2049,7 +2049,7 @@
     {
       "@type": "PropertyValue",
       "name": "Acoustic loss (ePTFE)",
-      "value": "<=1 dB"
+      "value": "low"
     },
     {
       "@type": "PropertyValue",
