@@ -120,7 +120,7 @@
 /automotive-waterproof-breathable-membrane.html  /automotive-waterproof-breathable-membrane/  301
 /mic-waterproof-vent-membrane-low-loss-app.html  /mic-waterproof-vent-membrane-low-loss/  301
 /technical-articles-on-membrane-technology.html  /technical-articles-on-membrane-technology/  301
-/tags/microphone-waterproof-acoustic-membrane/  /tags/sound-transmission-waterproof-film/  301
+/tags/microphone-waterproof-acoustic-membrane/  /acoustic-vent-membrane/  301
 /waterproof-acoustic-membrane-tws-earbuds.html  /waterproof-acoustic-membrane-tws-earbuds/  301
 /waterproof-breathable-membrane-principle.html  /waterproof-breathable-membrane-principle/  301
 /action-camera-waterproof-sound-membrane.html  /action-camera-waterproof-sound-membrane/  301
@@ -135,7 +135,7 @@
 /acoustic-vent-membrane-for-audio-devices/  /acoustic-vent-membrane/  301
 /automotive-electronics-vent-membrane.html  /automotive-electronics-vent-membrane/  301
 /fluorine-free-vs-eptfe-vent-membrane.html  /fluorine-free-vs-eptfe-vent-membrane/  301
-/tags/waterproof-sound-permeable-membrane/  /tags/acoustic-vent-membrane/  301
+/tags/waterproof-sound-permeable-membrane/  /acoustic-vent-membrane/  301
 /waterproof-acoustic-vent-smart-watch.html  /waterproof-acoustic-vent-smart-watch/  301
 /breathability-waterproof-calculator.html  /waterproof-breathable-membrane-principle/  301
 /eptfe-waterproof-breathable-membrane-2/  /eptfe-waterproof-breathable-membrane/  301
@@ -144,7 +144,7 @@
 /tpu-waterproof-breathable-membrane-2/  /tpu-waterproof-breathable-membrane/  301
 /membranes-for-tws-audio-devices.html  /membranes-for-tws-audio-devices/  301
 /pu-waterproof-breathable-membrane-2/  /pu-waterproof-breathable-membrane/  301
-/tags/waterproof-breathable-membrane/  /tags/eptfe-membrane/  301
+/tags/waterproof-breathable-membrane/  /eptfe-waterproof-breathable-membrane/  301
 /waterproof-breathable-membrane.html  /waterproof-breathable-membrane/  301
 /custom-die-cut-eptfe-membrane.html  /custom-die-cut-eptfe-membrane/  301
 /how-waterproof-membranes-work.html  /how-waterproof-membranes-work/  301
@@ -160,7 +160,7 @@
 /ip67-vs-ip68-explained.html  /ip67-vs-ip68-explained/  301
 /acoustic-vent-membrane-2/  /acoustic-vent-membrane/  301
 /wearable-electronics.html  /wearable-electronics/  301
-/tags/waterproof/  /tags/waterproof-membrane-principle/  301
+/tags/waterproof/  /eptfe-waterproof-breathable-membrane/  301
 /manufacturing/  /manufacturing-capability/  301
 /manufacturing  /manufacturing-capability/  301
 /support.html  /support/  301
@@ -192,3 +192,8 @@
 /ru-he-xuan-ze-gua-he-de-xie-ya-ping-heng-tou-qi-moxuan-xing-he-xin-yao-dian-quan-jie-xi-dian-zi-chan-pin-xuan-xing-xie-ya-ping-heng-tou-qi-mo-qian-bi-xu-kao-lu-de-6ge-guan-jian-yao-su-how-to-select-the-suitable-  /how-to-choose-the-right-waterproof-breathable-membrane-for-your-electronics-application/  301
 /ding-wei-qi-di-ke-xie-ya-ping-heng-tou-qi-mo-ying-yong-chang-jing-application-scenarios-of-locator-bottom-shell-pressure-balance-vent-membrane  /locator-bottom-shell-pressure-balance-vent-membrane/  301
 /yun-dong-xiang-ji-la-ba-fang-shui-tou-qi-mo-action-camera-speaker-waterproof-sound-membrane  /action-camera-waterproof-sound-membrane/  301
+# ===== D link-build 2026-12-29: no-slash variants for retired empty static tags =====
+/tags/microphone-waterproof-acoustic-membrane  /acoustic-vent-membrane/  301
+/tags/waterproof-breathable-membrane  /eptfe-waterproof-breathable-membrane/  301
+/tags/waterproof-sound-permeable-membrane  /acoustic-vent-membrane/  301
+/tags/waterproof  /eptfe-waterproof-breathable-membrane/  301
