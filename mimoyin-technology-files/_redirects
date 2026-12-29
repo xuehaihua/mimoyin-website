@@ -36,7 +36,7 @@
 /ti-xu-dao-xie-ya-ping-heng-tou-qi-mo-shaver-pressure-balance-vent-membrane.html  /shaver-pressure-balance-vent-membrane/  301
 /tpu-waterproof-breathable-membrane-properties-applications-and-advantages.html  /tpu-waterproof-breathable-membrane-properties-applications-and-advantages/  301
 /ti-xu-dao-xie-ya-ping-heng-tou-qi-mo-shaver-pressure-balance-vent-membrane  /shaver-pressure-balance-vent-membrane/  301
-/eptfe-vs-tpu-membrane-or-waterproof-breathable-film-comparison-guide.html  /eptfe-vs-tpu-membrane-comparison-guide/  301
+/eptfe-vs-tpu-membrane-or-waterproof-breathable-film-comparison-guide.html  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
 /tpu-waterproof-breathable-membrane/tpu-waterproof-breathable-membrane/  /tpu-waterproof-breathable-membrane/  301
 /la-ba-fang-shui-tou-sheng-mo-speaker-waterproof-sound-membrane.html  /speaker-waterproof-sound-membrane/  301
 /acoustic-vent-membrane-waterproof-sound-permeable-membrane.html  /acoustic-vent-membrane/  301
@@ -59,7 +59,7 @@
 /eptfe-waterproof-breathable-membrane-2.html  /eptfe-waterproof-breathable-membrane/  301
 /speaker-waterproof-sound-permeable-membrane  /speaker-waterproof-sound-membrane/  301
 /eptfe-waterproof-breathable-membrane.html  /eptfe-waterproof-breathable-membrane/  301
-/tags/comparison-articleseptfe-vs-tpudeng/  /eptfe-vs-tpu-membrane-comparison-guide/  301
+/tags/comparison-articleseptfe-vs-tpudeng/  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
 /tpu-waterproof-breathable-membrane-2.html  /tpu-waterproof-breathable-membrane/  301
 /acoustic-vent-membrane-for-audio-devices  /acoustic-vent-membrane/  301
 /pressure-equalization-vent-membrane.html  /pressure-equalization-vent-membrane/  301
@@ -93,8 +93,8 @@
 /ti-xu-dao-xie-ya-ping-heng-tou-qi-mo-shaver-pressure-balance-vent-membrane/  /shaver-pressure-balance-vent-membrane/  301
 /waterproof-sound-permeable-membrane-tws-earphones-bluetooth-speakers.html  /waterproof-sound-permeable-membrane-tws-earphones-bluetooth-speakers/  301
 /eptfe-waterproof-vent-membrane-small-shells-batteries-microphones.html  /eptfe-waterproof-vent-membrane-small-shells-batteries-microphones/  301
-/eptfe-vs-tpu-membrane-or-waterproof-breathable-film-comparison-guide/  /eptfe-vs-tpu-membrane-comparison-guide/  301
-/eptfe-vs-tpu-membrane-or-waterproof-breathable-film-comparison-guide  /eptfe-vs-tpu-membrane-comparison-guide/  301
+/eptfe-vs-tpu-membrane-or-waterproof-breathable-film-comparison-guide/  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
+/eptfe-vs-tpu-membrane-or-waterproof-breathable-film-comparison-guide  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
 /eptfe-waterproof-sound-permeable-membrane-small-acoustic-holes.html  /eptfe-waterproof-sound-permeable-membrane-small-acoustic-holes/  301
 /pressure-balance-vent-membrane-ip68-installation-aging-cost.html  /pressure-balance-vent-membrane-ip68-installation-aging-cost/  301
 /eptfe-waterproof-breathable-membrane-industrial-solutions.html  /eptfe-waterproof-breathable-membrane-industrial-solutions/  301
@@ -127,7 +127,7 @@
 /speaker-waterproof-sound-permeable-membrane/  /speaker-waterproof-sound-membrane/  301
 /wearable-waterproof-breathable-membrane.html  /wearable-waterproof-breathable-membrane/  301
 /eptfe-vent-membrane-manufacturer-guide.html  /eptfe-vent-membrane-manufacturer-guide/  301
-/eptfe-vs-tpu-membrane-comparison-guide.html  /eptfe-vs-tpu-membrane-comparison-guide/  301
+/eptfe-vs-tpu-membrane-comparison-guide.html  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
 /acoustic-vent-membrane-specifications.html  /acoustic-vent-membrane-specifications/  301
 /mic-waterproof-vent-membrane-low-loss.html  /mic-waterproof-vent-membrane-low-loss/  301
 /shaver-pressure-balance-vent-membrane.html  /shaver-pressure-balance-vent-membrane/  301
@@ -177,3 +177,8 @@
 /pressure-balance-vent-membrane-selection-guide  /pressure-equalization-vent-membrane/  301
 /acoustic-vent-membrane-waterproof-sound-permeable-membrane/  /acoustic-vent-membrane/  301
 /acoustic-vent-membrane-waterproof-sound-permeable-membrane  /acoustic-vent-membrane/  301
+
+# ===== A merge 2026-12-29: ePTFE vs TPU comparison guides merged into the detailed guide =====
+# former short comparison guide -> detailed comparison guide (301)
+/eptfe-vs-tpu-membrane-comparison-guide/  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
+/eptfe-vs-tpu-membrane-comparison-guide  /eptfe-vs-tpu-membrane-detailed-comparison-guide/  301
