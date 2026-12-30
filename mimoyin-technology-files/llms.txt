@@ -6,7 +6,9 @@
 
 - [ePTFE Waterproof Breathable Membrane](https://www.mimoyin.com/eptfe-waterproof-breathable-membrane/)
 - [Acoustic Vent Membrane](https://www.mimoyin.com/acoustic-vent-membrane/)
+- [Low-Loss MIC Waterproof Vent Membrane](https://www.mimoyin.com/mic-waterproof-vent-membrane-low-loss/)
 - [Pressure Equalization Vent Membrane](https://www.mimoyin.com/pressure-equalization-membrane/)
+- [MMY-8010B Black-and-White Dual-Side Vent Membrane (IP68)](https://www.mimoyin.com/pressure-balance-vent-membrane-black-roll-ip68/)
 - [TPU Waterproof Breathable Membrane](https://www.mimoyin.com/tpu-waterproof-breathable-membrane/)
 - [PU Waterproof Breathable Membrane](https://www.mimoyin.com/pu-waterproof-breathable-membrane/)
 - [Custom Die-Cut ePTFE Membrane](https://www.mimoyin.com/custom-die-cut-eptfe-membrane/)
@@ -28,6 +30,9 @@
 - [IP67 vs IP68 Explained](https://www.mimoyin.com/ip67-vs-ip68-explained/)
 - [Airflow vs Water Entry Pressure Trade-off](https://www.mimoyin.com/airflow-vs-water-entry-pressure-tradeoff/)
 - [Why Airflow Needs a Fixed Test Basis](https://www.mimoyin.com/why-airflow-needs-fixed-test-basis/)
+- [PU Waterproof Breathable Membrane for Cost-Sensitive Electronics](https://www.mimoyin.com/pu-waterproof-breathable-membrane-solutions/)
+- [TPU Waterproof Breathable Membrane: Heat Sealing & Applications](https://www.mimoyin.com/tpu-waterproof-breathable-membrane-properties-applications-and-advantages/)
+- [ePTFE Waterproof Sound-Permeable Membrane for Small Acoustic Holes](https://www.mimoyin.com/eptfe-waterproof-sound-permeable-membrane-small-acoustic-holes/)
 
 ## Applications
 
@@ -36,6 +41,7 @@
 - [Wearable Electronics](https://www.mimoyin.com/wearable-electronics/)
 - [Industrial Sensors](https://www.mimoyin.com/industrial-sensors/)
 - [Outdoor Lighting](https://www.mimoyin.com/outdoor-lighting/)
+- [Waterproof Sound-Permeable Membrane for TWS Earphones and Bluetooth Speakers](https://www.mimoyin.com/waterproof-sound-permeable-membrane-tws-earphones-bluetooth-speakers/)
 
 ## Company and Contact
 
@@ -44,4 +50,4 @@
 - [Contact Us](https://www.mimoyin.com/contact/)
 - [Support](https://www.mimoyin.com/support/)
 
-Updated: 2026-12-28
+Updated: 2026-12-30
