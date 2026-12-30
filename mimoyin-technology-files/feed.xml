@@ -225,7 +225,7 @@
 <li class="markdown-li"><strong>1,000–3,000 ml/min:</strong> Balanced performance for most applications</li>
 <li class="markdown-li"><strong>5,000–15,000 ml/min:</strong> High breathability for heat-sensitive electronics</li>
 </ul>
-<p class="markdown-p">Use our <a class="markdown-link" href="https://www.mimoyin.com/breathability-waterproof-calculator/" target="_blank" rel="noopener noreferrer">Breathability-Waterproof Calculator</a> to estimate the right membrane for your enclosure.</p>
+<p class="markdown-p">Use our <a class="markdown-link" href="https://www.mimoyin.com/breathability-waterproof-calculator.html" target="_blank" rel="noopener noreferrer">Breathability-Waterproof Calculator</a> to estimate the right membrane for your enclosure.</p>
 <h3 class="markdown-h3">3.3 Temperature Range</h3>
 <p class="markdown-p">Consider both operating and storage temperatures:</p>
 <ul class="markdown-ul" data-level-mod="0">
@@ -240,7 +240,7 @@
 <li class="markdown-li"><strong>TPU acoustic grade:</strong> low acoustic loss (good for wearables)</li>
 <li class="markdown-li"><strong>Standard membranes:</strong> Not suitable for critical audio applications</li>
 </ul>
-<p class="markdown-p">Explore our <a class="markdown-link" href="https://www.mimoyin.com/acoustic-waterproof-membrane/" target="_blank" rel="noopener noreferrer">Acoustic Waterproof Membrane</a> solutions for audio applications.</p>
+<p class="markdown-p">Explore our <a class="markdown-link" href="https://www.mimoyin.com/acoustic-waterproof-membrane/" target="_blank" rel="noopener noreferrer">Acoustic Waterproof Membrane</a> solutions for audio applications. For a single membrane that covers both pressure balance and waterproof sound transmission, review the <a class="markdown-link" href="https://www.mimoyin.com/pressure-balance-vent-membrane-black-roll-ip68/" target="_blank" rel="noopener noreferrer">MMY-8010B black-and-white dual-side vent membrane</a>.</p>
 <h3 class="markdown-h3">3.5 Membrane Dimensions</h3>
 <p class="markdown-p">Custom die-cutting is available for all materials:</p>
 <ul class="markdown-ul" data-level-mod="0">
@@ -1795,6 +1795,7 @@
 <li>Industrial control boxes and gauges</li>
 <li>Marine and agricultural electronics</li>
 </ul>
+<p>For compact ports that combine pressure equalization with waterproof sound transmission, see the <a href="/pressure-balance-vent-membrane-black-roll-ip68/">MMY-8010B black-and-white dual-side membrane</a> (0.11 mm, IP68, 3000 ml/min/cm²@7kPa).</p>
 <p>Air flow values in this data sheet follow a fixed Ø10 mm orifice at 7 kPa; for the reasoning behind that test basis, read <a href="/why-airflow-needs-fixed-test-basis/">why ePTFE airflow needs a fixed Ø10 mm / 7 kPa test basis</a>.</a></p><h2>How to Select the Right Vent</h2>
 <p>Choose based on: (1) required air flow for equalization speed, (2) water column for the environment, and (3) mounting form (patch, screw-in valve, or insert). High-submersion parts need the 30–50 m grade.</p>
 <h2>Frequently Asked Questions</h2>
